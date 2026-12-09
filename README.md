@@ -22,3 +22,5 @@ Bootstrap подключается с CDN.
 ## Скриншот
 
 ![Страница списка задач](public/screenshots/tasks.png)
+
+![Дополнительный скриншот](https://github.com/user-attachments/assets/0486586c-8065-48e6-ad9d-88c4821e1c68)
